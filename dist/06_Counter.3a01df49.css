@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Poppins, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  display: flex;
+}
+
+#counter-container {
+  -webkit-backdrop-filter: blur(15px);
+  background: #ffffff1f;
+  border-radius: 20px;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  width: 340px;
+  padding: 40px 30px;
+  display: flex;
+  box-shadow: 0 15px 40px #00000040;
+}
+
+#count {
+  color: #fff;
+  text-shadow: 0 5px 12px #0000004d;
+  font-size: 5rem;
+  font-weight: 700;
+}
+
+.buttons {
+  gap: 15px;
+  width: 100%;
+  display: flex;
+}
+
+button {
+  cursor: pointer;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  flex: 1;
+  padding: 14px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: all .25s;
+}
+
+#increment {
+  background: linear-gradient(135deg, #00c853, #64dd17);
+}
+
+#increment:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px #00c85359;
+}
+
+#decrement {
+  background: linear-gradient(135deg, #ff1744, #ff6d00);
+}
+
+#decrement:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px #ff174459;
+}
+
+button:active {
+  transform: scale(.96);
+}
+/*# sourceMappingURL=06_Counter.3a01df49.css.map */
